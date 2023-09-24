@@ -12,6 +12,9 @@ https://gist.github.com/gilbertalgordo
 
 [![CRDA Scan](https://github.com/gilbertalgordo/ubuntu-make/actions/workflows/crda.yml/badge.svg)](https://github.com/gilbertalgordo/ubuntu-make/actions/workflows/crda.yml)
 
+[![CodeQL](https://github.com/gilbertalgordo/ubuntu-make/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/ubuntu-make/actions/workflows/github-code-scanning/codeql)
+
+
 
 
 

@@ -6,4 +6,7 @@ https://gist.github.com/gilbertalgordo
 
 [![pages-build-deployment](https://github.com/gilbertalgordo/ubuntu-make/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/gilbertalgordo/ubuntu-make/actions/workflows/pages/pages-build-deployment)
 
+[![OSSAR](https://github.com/gilbertalgordo/ubuntu-make/actions/workflows/ossar.yml/badge.svg)](https://github.com/gilbertalgordo/ubuntu-make/actions/workflows/ossar.yml)
+
+
 

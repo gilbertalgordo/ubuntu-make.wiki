@@ -10,6 +10,8 @@ https://gist.github.com/gilbertalgordo
 
 [![Microsoft Defender For Devops](https://github.com/gilbertalgordo/ubuntu-make/actions/workflows/defender-for-devops.yml/badge.svg)](https://github.com/gilbertalgordo/ubuntu-make/actions/workflows/defender-for-devops.yml)
 
+[![CRDA Scan](https://github.com/gilbertalgordo/ubuntu-make/actions/workflows/crda.yml/badge.svg)](https://github.com/gilbertalgordo/ubuntu-make/actions/workflows/crda.yml)
+
 
 
 
